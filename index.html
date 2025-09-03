@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>k-NN Regression Demo</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>k-NN Regression</h1>
+
+      <section class="controls">
+        <label>Points: <input id="nPoints" type="number" min="1" max="2000" value="100"/></label>
+        <label>k: <input id="kInput" type="number" min="1" max="50" value="5"/></label>
+        <button id="regen">Regenerate</button>
+        <button id="clearPred">Clear Predictions</button>
+      </section>
+
+      <canvas id="plane" width="900" height="600"></canvas>
+
+      <section class="info">
+        <p>Click anywhere on the plane to add a query point (unknown label). The app finds the k nearest labeled points and predicts the value as their average.</p>
+        <p>Nearest neighbors are highlighted and lines drawn to the query point. Labels are shown inside each point.</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
